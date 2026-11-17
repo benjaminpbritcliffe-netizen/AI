@@ -1,22 +1,19 @@
 # Definition of Machine Learning
 
-Machine learning allows computers to use dataa to forecast the future.
-without specificaally being programmed.
+Machine learning allows computers to learn patterns from data and use them to make predictions, without being explicitly programmed.
 
-## What is a model
+## What Is a Model?
 
-a model is a program that can be used to recognise a pattern in data.
+A model is a program that can be used to recognise patterns in data. For example, a model can be used to:
 
-a model can be used to predict future behaviours
+- **Predict** a numeric value, such as future sales (*regression*)
+- **Categorise** something as one thing or another, such as spam or not spam (*classification*)
+- **Group** similar items together without labels (*clustering*)
+- **Recognise** people, objects and landmarks in images it hasn't seen before (*computer vision*)
+- **Understand** the context of natural human text or speech (*NLP*)
 
-another model could be used to categorise something as one thing or another
+## Training and Evaluating a Model
 
-a model can be used to recognise people, objects and landmarks using unseen images
-
-a model can be used to understand the context of natural of natural human text or speech
-
-- you train a model using training data, you pass in training data
-
-- you evaluate a model using test data to measure how accurate is it.
-- via percentage basis or true or false.
-- Once a mdoel has been deployed it can recognise patterns in data it has never seen before.
+- You **train** a model by passing in training data.
+- You **evaluate** a model using separate test data to measure how accurate it is, using metrics such as accuracy (the percentage of correct predictions).
+- Once a model has been deployed, it can recognise patterns in data it has never seen before. Using a deployed model to make predictions is called **inferencing**.

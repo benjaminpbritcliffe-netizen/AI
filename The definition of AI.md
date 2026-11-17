@@ -1,75 +1,55 @@
-# What actually is AI?
+# What Actually Is AI?
 
-what is artificial intelligence in this context?
+What is artificial intelligence in this context?
 
-it is basically the concept of human intelligence inside of machines.
+It is basically the concept of human intelligence inside machines: the theory and development of computer systems able to perform tasks that normally require human intelligence, such as visual perception, speech recognition, decision-making and translation between languages.
 
-the theory in development of computer systems able to
-perform tasks hat normally require human intelligence,
-such as visual perception, speech recognition, decision-making,
-and translation between languages.
-
-One for one mapping to Azure AI services.
-
-it is basically the concept of human intelligence inside
-of machines.
+Each of these capabilities maps to an Azure AI service in Microsoft Foundry (for example, Azure Speech for speech and Azure Language for text).
 
 ## General AI
 
-Is a computer system that can take control of itself,
-its self aware, can teach itself a new task
-does not currently exist in real life in any great form.
+A computer system that can control itself, is self-aware and can teach itself new tasks. It does not currently exist in any meaningful form.
 
-Wheat we're takling about when discussing Azure.
+## Narrow AI
 
-Computer systems which use human intelligence have very strong limitations
+This is what we're talking about when discussing Azure.
 
-henever you talk to your phone or you talk to your home speaker, such as
-you're saying, what is the weather today?
-
-These are examples of a narrow field of AI.
+Narrow AI systems are built for a specific task and have strong limitations outside it. Whenever you talk to your phone or home speaker, for example asking "What is the weather today?", you are using narrow AI.
 
 ## Machine Learning
 
- machine learning is really how the computer can teach itself to develop its own algorithm.
-
-### Unsupervised Learning
-
- Ability to find patterns in data without human help
- For unsupervised learning, you just point it at some data
-
-Unsupervised learning is when you present it with
-data, it's clearly labeled what field is A, what field is B,
-you give it specific instructions on what to look for,
-and it goes and it tries to solve that
-
-For unsupervised learning, you just point it at some data
-and it will find patterns that you didn't even know existed.
+Machine learning is how a computer learns from data to build its own model, instead of being explicitly programmed with rules. See [The Definition Of ML](The%20Definition%20Of%20ML.md).
 
 ### Supervised Learning
 
- Humans label the data and gives general guidance
+Humans label the data and give general guidance.
 
-## Nautal Language Processing
+You present the model with data where it is clearly labelled which field is A and which is B, and the model learns to predict the label for new data.
 
- is what allows machines to both read and understand what is.
+### Unsupervised Learning
 
- Allows a mchine to read and understand human language
+The ability to find patterns in data without human help.
 
- Machine Translation
- Question Answering
- Sentiment Analysis
+You just point it at some unlabelled data and it finds patterns (such as groups or clusters) that you didn't even know existed.
+
+## Natural Language Processing (NLP)
+
+Allows a machine to read and understand human language. Examples:
+
+- Machine translation
+- Question answering
+- Sentiment analysis
+- Keyword extraction
+- Entity detection
+- Summarisation
 
 ## AI Perception
 
-The ability to use input from non-traditional sensors
+The ability to use input from non-traditional sensors, such as:
 
-Such as:
+- Images
+- Video
+- Audio
+- LIDAR and SONAR (e.g. in cars)
 
-Images
-Video
-Audio
-Cars - LIDAR and SONAR
-
-This covers fields like facial recognition, speech
-recognition, and general object recognition.
+This covers fields like facial recognition, speech recognition and general object recognition.

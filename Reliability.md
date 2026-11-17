@@ -3,6 +3,8 @@
 An AI system must behave consistently, handle unexpected inputs gracefully, and avoid causing harm,
 whether through failure, misuse, or adversarial attack.
 
+> **Microsoft definition:** "AI systems should perform reliably and safely."
+
 ## Edge Case Coverage
 
 During development, the system should be tested against a sufficiently broad range of conditions,
@@ -39,3 +41,7 @@ so that its reliability and safety have been checked under pressure, not just in
 The system must have safeguards that prevent it from producing dangerous or weaponisable content.
 When someone tries to generate something harmful, the model should refuse,
 and ideally explain the refusal or point them to a safe alternative.
+
+## Example Exam Scenario
+
+An autonomous vehicle's AI is tested in fog, snow and at night before release, and hands control back to the driver when it is uncertain. This supports the **reliability and safety** principle.

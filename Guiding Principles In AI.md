@@ -1,51 +1,69 @@
+# Responsible AI Principles
 
-# AI Principles
+Microsoft defines six principles for responsible AI. Each has its own detailed note.
 
-- Fairness
+## Fairness — [notes](Fairness.md)
 
-AI Systems should treat everyone fairly and avoid affecting similarly situated individuals in different ways. AI systems should not discriminate against people based on race, gender, religion, or other protected characteristics.
+> "AI systems should treat all people fairly."
 
-Imagine a bank loan AI system that gave more money to people named Michael and less money to people named Alice. This would be an example of unfairness in AI.
+AI systems should treat everyone fairly and avoid affecting similarly situated individuals in different ways. They should not discriminate against people based on race, gender, religion or other protected characteristics.
 
-- Reliability and Safety
+Example: a bank loan AI that gives more money to people named Michael and less to people named Alice would be unfair.
 
-To build trust, it's critical that AI systems are reliable and safe. This means that they should perform consistently and as expected, even in unexpected situations/conditions.
+## Reliability and Safety — [notes](Reliability.md)
 
-- Privacy and Security
+> "AI systems should perform reliably and safely."
 
-AI must respect privacy and ensure that personal data is protected. This includes implementing strong security measures to prevent unauthorized access and data breaches.
+To build trust, AI systems must be reliable and safe. They should perform consistently and as expected, even in unexpected situations or conditions.
 
-- Inclusiveness
+## Privacy and Security — [notes](Privacy%20And%20Security.md)
 
-Everyone should benefit from inteligent technology. AI systems should be designed to be inclusive and accessible to all, regardless of their abilities or background.
+> "AI systems should be secure and respect privacy."
 
-Example: How does a voice assistant work for someone who has a speech impediment?
+AI must respect privacy and protect personal data. This includes strong security measures to prevent unauthorised access and data breaches.
 
-How does a video only product work for someone who is blind?
+## Inclusiveness — [notes](Inclusiveness.md)
 
-- Transparency
+> "AI systems should empower everyone and engage people."
 
-When AI systems are used to help make decisions, it is important that the decision-making process is transparent. This means that people should be able to understand and explain how and why decisions are made.
+Everyone should benefit from intelligent technology. AI systems should be designed to be inclusive and accessible to all, regardless of their abilities or background.
 
-- Accountability
+Examples: How does a voice assistant work for someone who has a speech impediment? How does a video-only product work for someone who is blind?
 
-AI developers and users must be held accountable for the decisions made by AI systems. This includes ensuring that there are mechanisms in place to address any harm caused by these systems.
+## Transparency — [notes](Transparency.md)
 
-AI Systems should not be the final authority in any decision that has a major impact on peoples live - Employment, Finances, Health Care, Human Safety etc.
+> "AI systems should be understandable."
+
+When AI systems help make decisions, the decision-making process should be transparent. People should be able to understand how and why decisions are made.
+
+## Accountability — [notes](Accountability.md)
+
+> "People should be accountable for AI systems."
+
+The people who design and deploy AI systems must be accountable for how they operate, with mechanisms in place to address any harm they cause.
+
+AI systems should not be the final authority on any decision that has a major impact on people's lives, such as employment, finances, healthcare or human safety.
 
 There should be regular review of how the AI is operating and regular improvement of the model.
 
-## Unintended Consequences Examples
+## Unintended Consequences
 
-- The prevalence of AI causes some ethical and moral challenges
+The spread of AI raises ethical and moral challenges. Leaving important decisions to a computer can lead to decisions that are:
 
-- Unintended Consequences of leaving important decisions to a computer
+- Wrong
+- Illegal, or against your own values
+- Impossible for anybody to explain
+- Harmful to society at large
 
-- Decisions that are wrong
+## Quick Exam Tip
 
-- Decisions that are illegal or go against your own values.
+Match the scenario to the principle by asking what went wrong:
 
-- Decisions that cannot be explained by anybody. An unintended consequence.
-
-- Decisions that are harmful to society at large.
-
+| If the scenario is about... | The principle is... |
+| --- | --- |
+| One group getting worse outcomes | Fairness |
+| The system failing, behaving unpredictably or causing harm | Reliability and Safety |
+| Personal data being exposed or misused | Privacy and Security |
+| Someone being unable to use the system | Inclusiveness |
+| Nobody understanding how a decision was made | Transparency |
+| Nobody being responsible, or no human oversight | Accountability |
