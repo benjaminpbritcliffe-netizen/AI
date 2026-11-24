@@ -1,37 +1,42 @@
 # Transparency
 
-People who interact with or affected by an AI System should be able to understand how it works, why it produced a given output
-and explain its limitations.
+People who interact with or are affected by an AI System should be able to understand how it works, why it produced a given output
+and what its limitations are.
+
+> **Microsoft definition:** "AI systems should be understandable."
 
 ## Explainability
 
-Can the systems decisions be explained in human understandable terms
-And can it be explained how it works in certain situations
+Can the system's decisions be explained in human-understandable terms?
+And can it be explained how it works in certain situations?
 
 ## Model Cards and Documentation
 
-A Model card is a standard documentation that explains the capability
-how it was trained, when it was trained
-its main capabilities and limitations
-Out of scope use cases explained.
+A model card is standard documentation for a model that explains:
 
-Explain what its good at and what its not so good at.
+- What it does and its main capabilities
+- How and when it was trained
+- What it's good at and what it's not so good at (strengths and limitations)
+- Out-of-scope use cases
 
-## Confidence and uncertainty.
+## Confidence and Uncertainty
 
-The AI Model should be confident at its answers, but also be able to express uncertainty.
-It should tell the user when its not certain about a response
+The AI model should be calibrated: how confident it sounds should match how accurate it actually is.
+It should tell the user when it's not certain about a response.
 
 ## Disclosure of AI Involvement
 
-We should let users aware they are speaking to an AI bot or using an AI System and not to be fooled into thinking of speaking to an actual human.
+Users should be made aware that they are talking to an AI bot or using an AI system, and should not be fooled into thinking they are speaking to an actual human.
 
 ## Auditability
 
-Have logs and have the decisions logged with model info an factors to be reviewed later.
+Keep logs of the decisions made, along with the model info and factors, so they can be reviewed later.
 
-## Limitations Communicaitons
+## Limitations Communication
 
-If there is out of scope information or known limitations
-They should be listed and documented and communicate when data was trained.
+If there is out-of-scope information or known limitations,
+they should be listed, documented and communicated, including the training data cut-off date.
 
+## Example Exam Scenario
+
+A bank's AI rejects a loan application. The applicant is told which factors (such as income and credit history) led to the decision. This supports the **transparency** principle.

@@ -1,4 +1,4 @@
-# Considerations for Fairness in an AI Solution
+# Fairness
 
 An AI system should produce equitable outcomes for all people, regardless of demographic characteristics such as race, gender, age, disability, religion or socioeconomic status.
 

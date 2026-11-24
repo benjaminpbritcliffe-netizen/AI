@@ -8,7 +8,7 @@ Each of these capabilities maps to an Azure AI service in Microsoft Foundry (for
 
 ## General AI
 
-A computer system that can control itself, is self-aware and can teach itself new tasks. It does not currently exist in any meaningful form.
+A computer system with human-level intelligence across any task, able to teach itself new tasks it wasn't built for. It does not currently exist in any meaningful form.
 
 ## Narrow AI
 
